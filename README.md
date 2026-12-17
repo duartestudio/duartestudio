@@ -1,16 +1,18 @@
-## Hi there 👋
+# Duarte Studio
 
-<!--
-**duartestudio/duartestudio** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Estúdio independente de aplicativos e software.  
+Construindo ferramentas digitais simples, rápidas e úteis.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Projetos em destaque
+
+| Projeto | Descrição | Status |
+| :--- | :--- | :--- |
+| **FichaPro** | Aplicativo simples para criar, organizar e acompanhar fichas de treino na academia. | Em desenvolvimento |
+
+---
+
+### Contato
+* **Site:** em breve
+* **E-mail:** jeanduartequeirozz@gmail.com
